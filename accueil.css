@@ -1,0 +1,323 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(images/F\ amaz.jpg);
+    color: black;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+    /* En-tête */
+.entete {
+    background-color: rgba(4, 112, 53, 0.459);
+    padding: 1rem 2rem;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav{
+    margin: initial;
+}
+
+.titre-entete {
+    display: initial;
+    margin: initial;
+    font-weight: bold;
+    text-align: initial;
+
+}
+
+.menu-navigation {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+
+}
+
+.lien-menu {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.lien-menu:hover,.lien-menu:focus {
+    color: orangered;
+    outline: none;
+}
+/* main */
+
+main{
+    width: 90%;
+    margin: 0 auto;
+    background-color: #f0f0f06c;
+}
+    /* Conteneur principal */
+.conteneur-principal {
+    padding: 2rem;
+    max-width: 90%;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+    /* Présentation générale */
+.presentation-generale {
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+.titre-section {
+    color: #f08a5d;
+    font-size: 35px;
+    text-align: center ;
+    border-bottom: 3px solid maroon;
+}
+
+.texte-presentation {
+    font-size: 1.1rem;
+    color: black;
+    margin: 0 auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+    /* Liste espèces */
+.liste-especes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+
+.carte-espece {
+    background-color: #95d5b2;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.carte-espece:hover,.carte-espece:focus-within {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.conteneur-image-espece {
+    background-color: #533e2d;
+    height: 30vh;
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 4px solid black;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    min-height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.conteneur-image-espece img {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.nom-espece {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: var(--brun-terre);
+    margin: 1rem;
+    text-align: center;
+}
+
+.description-espece {
+    font-size: 1rem;
+    color: black;
+    padding: 0 1rem 1rem 1rem;
+    flex-grow: 1;
+    text-align: justify;
+}
+
+    /* fin du footer */
+footer{
+    display: block;
+    background: linear-gradient(0deg,rgb(97, 95, 95) 0%, black 100%);
+    text-align: center;
+    height: 90px;
+    margin-top: 2%;
+    
+}
+
+.copyright{
+    width: initial;
+}
+
+.image_lien_what{
+    display: none;
+    justify-content: right;
+    padding-top: 10px;
+    width: 20%;
+}
+
+.image_lien_mail{
+    display: none;
+    justify-content: left;
+    padding-top: 10px;
+    width: 20%;
+}
+
+.vers_what{
+    background-color: chocolate;
+    width: 50%;
+    height: 80%;
+}
+
+.vers_gmail{
+    background-color: chocolate;
+    width: 50%;
+    height: 80%;
+}
+
+.mon_site{
+    color: white;  
+    padding-top: 2% ; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.mon_ad_mail{
+    color: white;   
+    padding-top: 1% ; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.mail,.FowLer_site{
+    font-size: 16px;
+    font-style: oblique;
+    color: bisque;
+    text-decoration: none;
+}     
+/* fin du footer */
+
+@media screen and (max-width:767px) {
+    main{
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .titre-entete {
+        display: inline-block;
+        margin: 0 auto;
+        font-weight: bold;
+        text-align: center;
+
+    }
+
+    .menu-navigation {
+        list-style: none;
+        display: block;
+    }
+
+        /* Liste espèces */
+    .liste-especes {
+        display: block;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .carte-espece {
+        width: 95%;
+        margin: 0 auto 4%;
+
+    }
+
+}
+
+@media screen and (min-width:768px) and (max-width:890px) {
+
+    main{
+        width: 100%;
+        margin: 0 auto;
+
+    }
+
+    .titre-entete {
+        display: inline-block;
+        margin: 0 auto;
+        font-weight: bold;
+        text-align: center;
+
+    }
+
+    .menu-navigation {
+        list-style: none;
+        display: block;
+    }
+
+    main{
+        width: 95%;
+        margin: 0 auto;
+
+    }
+
+    /* Liste espèces */
+    .liste-especes {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .carte-espece {
+        width: 45%;
+        margin: 0 auto 4%;
+
+    }
+
+    footer{
+        margin: initial;
+    }
+
+}
+@media screen and (min-width:890px) and (max-width:1023px) {
+
+    main{
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    /* Liste espèces */
+    .liste-especes {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .carte-espece {
+        width: 45%;
+        margin: 0 auto 4%;
+
+    }
+
+    footer{
+        margin: initial;
+    }
+
+}
+
